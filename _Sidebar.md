@@ -19,3 +19,5 @@
 [Condensed Ores](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Condensed-Ores)
 
 [Dimensional Ores](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Dimensional-Ores)
+
+[Simple Ghost Blocks](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Simple-Ghost-Blocks)
