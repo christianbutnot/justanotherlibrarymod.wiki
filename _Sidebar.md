@@ -21,3 +21,5 @@
 [Dimensional Ores](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Dimensional-Ores)
 
 [Simple Ghost Blocks](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Simple-Ghost-Blocks)
+
+[Excavators, Hammers, and Paxels](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Excavators,-Hammers,-and-Paxels)
