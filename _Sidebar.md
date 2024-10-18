@@ -6,9 +6,9 @@
 
 [Mod Information](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Mods)
 
-[Essentially Mods](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Essentially...)
-
 [ProgressionUtils](https://github.com/christianbutnot/justanotherlibrarymod/wiki/ProgressionUtils)
+
+[Essentially Mods](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Essentially...)
 
 [More Metals (and Addons)](https://github.com/christianbutnot/justanotherlibrarymod/wiki/More-Metals-(and-it's-addons))
 
