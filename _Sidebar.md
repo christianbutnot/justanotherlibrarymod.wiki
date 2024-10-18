@@ -14,14 +14,22 @@
 
 [Better Ender Pearls](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Better-Ender-Pearls)
 
+[Resourceful](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Resourceful)
+
 [Essentially Mods](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Essentially...)
 
 [Enchantments](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Enchantments)
 
 [Condensed Ores](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Condensed-Ores)
 
+[Resource Potatoes](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Resource-Potatoes)
+
 [Dimensional Ores](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Dimensional-Ores)
+
+[Nether Materials](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Nether-Materials)
 
 [Simple Ghost Blocks](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Simple-Ghost-Blocks)
 
 [Excavators, Hammers, and Paxels](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Excavators,-Hammers,-and-Paxels)
+
+[Spears, and Knives (and more?)](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Spears-and-Knives-(and-more%3F))
