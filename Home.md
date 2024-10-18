@@ -1,4 +1,4 @@
-**JustAnotherLibrary**
+# **JustAnotherLibrary**
 
 JustAnotherLibrary is a Library Mod for Minecraft, utilized by any and all ProgressionisticCreations mods. This wiki will provide an in-depth look into how you can utilize JAL if you so please, or atleast provide you with information into all of the other mods made by ProgressionisticCreations.
 
