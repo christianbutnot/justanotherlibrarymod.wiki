@@ -1,5 +1,7 @@
 # Enchantments
-Most of the enchantments we add are done via Bountiful Enchantments! This mod's entire purpose is to add enchantments that are Vanilla-like, and that is what it has accomplished!
+Most of the enchantments we add are done via Bountiful Enchantments! This mod's entire purpose is to add enchantments that are Vanilla-like, and that is what it has accomplished! 
+
+These enchantments are included in both the Mod and Datapack version of Bountiful Enchantments
 
 ## Custom Enchantments
 Backstab - Grants the wielder an increased chance to hit a critical strike (Axes & Swords)
