@@ -12,4 +12,10 @@
 
 [More Metals (and Addons)](https://github.com/christianbutnot/justanotherlibrarymod/wiki/More-Metals-(and-it's-addons))
 
+[Better Ender Pearls](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Better-Ender-Pearls)
+
 [Enchantments](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Enchantments)
+
+[Condensed Ores](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Condensed-Ores)
+
+[Dimensional Ores](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Dimensional-Ores)
