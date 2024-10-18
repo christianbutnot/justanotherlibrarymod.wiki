@@ -22,7 +22,11 @@ Some vanilla materials receive shears from this mod. Wooden, Flint, Stone, and A
 
 ## Set Bonuses
 Set Bonuses are effects given to the player when equipping a full set of armor. 
+
 Emerald Armor gives you Luck. Amethyst gives you Luck and Haste.
+
 Quartz gives you Fire Resistance. Redstone gives you Strength.
+
 Blazing gives you Fire Resistance, and Slow Falling.
+
 Obsidian gives you Resistance and Fire Resistance.
