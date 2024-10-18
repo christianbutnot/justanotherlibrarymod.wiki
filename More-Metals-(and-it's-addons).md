@@ -17,7 +17,9 @@ Lead - Found in the overworld above y=-50
 
 ### Alloys
 Electrum - Made from Gold and Silver Dust
+
 Steel - Made from Iron and Coal Dust
+
 Bronze - Made from Copper and Tin Dust
 
 ## Armor and Tools
