@@ -1,1 +1,1 @@
-asdf
+[Main Page](https://github.com/christianbutnot/justanotherlibrarymod/wiki)
