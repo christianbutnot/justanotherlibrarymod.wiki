@@ -12,3 +12,4 @@
 
 [More Metals (and Addons)](https://github.com/christianbutnot/justanotherlibrarymod/wiki/More-Metals-(and-it's-addons))
 
+[Enchantments](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Enchantments)
