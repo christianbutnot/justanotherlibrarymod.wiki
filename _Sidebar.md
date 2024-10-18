@@ -10,7 +10,7 @@
 
 [More Metals (and Addons)](https://github.com/christianbutnot/justanotherlibrarymod/wiki/More-Metals-(and-it's-addons))
 
-[Royal Crowns] (https://github.com/christianbutnot/justanotherlibrarymod/wiki/Royal-Crowns)
+[Royal Crowns](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Royal-Crowns)
 
 [Better Ender Pearls](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Better-Ender-Pearls)
 
