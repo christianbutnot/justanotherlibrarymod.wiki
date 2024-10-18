@@ -4,10 +4,15 @@ More Metals is a mod that adds various new forms of ingots and materials that en
 
 ## Metals
 Aluminum - Found in the overworld above y=0
+
 Tin - Found in the overworld above y=0
+
 Silver - Found in the overworld above y=0
+
 Nickel - Found in the overworld above y=0
+
 Zinc - Found in the overworld above y=0
+
 Lead - Found in the overworld above y=-50
 
 ### Alloys
