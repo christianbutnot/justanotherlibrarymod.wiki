@@ -3,7 +3,7 @@
 ProgressionUtils main focus is being the focus point of my modpacks. It adds my favorite, most progression-based armors and tools, various custom loot items found in chests, from blocks, and from mobs. It utilizes my library mod for all of its item types, armor and tool functions, and more.
 
 ## Ores
-# Maralite and Argoliem
+### Maralite and Argoliem
 Basic ores, found in the Overworld around y=0, these ores are referred to as Gems, and are used in various crafting recipes. While they do not have their own armors and tools (may be implemented in the future!) they are still important resources to gather. These gems are used in the creation of Cores, which have not been fully utilized yet.
 
 ### Strossnium and Taninite
