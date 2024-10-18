@@ -1,4 +1,4 @@
-[Main Page](https://github.com/christianbutnot/justanotherlibrarymod/wiki)
+[JustAnotherLibrary](https://github.com/christianbutnot/justanotherlibrarymod/wiki)
 
 [Datapack Information](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Datapacks)
 
