@@ -19,7 +19,7 @@ With a variety of different enchantments for different pieces, this is a nice va
 
 https://legacy.curseforge.com/minecraft/data-packs/bountiful-enchantments-datapack
 
-## **Bountiful Enchantments: Overloaded (Mod) **
+## **Bountiful Enchantments: Overloaded (Mod)**
 
 Bountiful Enchantments has an add-on mod! This mod is essentially the same as Overloaded Enchantments, but for Bountiful! It takes each custom enchant and raises it's max level past what I deemed "Vanilla" enough. 
 
