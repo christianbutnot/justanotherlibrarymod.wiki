@@ -19,6 +19,10 @@ With a variety of different enchantments for different pieces, this is a nice va
 
 https://legacy.curseforge.com/minecraft/data-packs/bountiful-enchantments-datapack
 
+## **Bountiful Enchantments: Overloaded (Mod) **
+
+Bountiful Enchantments has an add-on mod! This mod is essentially the same as Overloaded Enchantments, but for Bountiful! It takes each custom enchant and raises it's max level past what I deemed "Vanilla" enough. 
+
 ## **Clean Cut (Datapack)**
 
 Clean Cut is inspired by Ultra-Hardcore. In most youtuber UHC's and some UHC servers, they had a plugin that would auto smelt ores and foods as you obtained them to cut wasted time for content purposes. This datapack introduces this exact concept to the vanilla world! Animals auto-cook on death, and ores auto smelt on mining.
