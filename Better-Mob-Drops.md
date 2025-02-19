@@ -4,9 +4,15 @@ Better Mob Drops is another Data-Driven mod that adds no items or blocks to the 
 
 ## What does it do?
 -- Ender Dragons, Withers, and Wardens can drop their respective areas smithing template. Ender Dragons require death by sword for this to have a chance to occur.
+
 -- Blazes can now drop Glowstone Dust
+
 -- Creepers have an increase rate of Gunpowder drop
+
 -- Donkeys and Horses have an increase rate of Leather drop
+
 -- Phantoms have a guaranteed single drop of phantom membrane
+
 -- Husks can now drop sand
+
 -- Endermen, when killed with an axe, has a chance of dropping Chorus Fruit
