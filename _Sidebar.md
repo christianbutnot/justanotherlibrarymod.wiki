@@ -33,3 +33,9 @@
 [Excavators, Hammers, and Paxels](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Excavators,-Hammers,-and-Paxels)
 
 [Spears, and Knives (and more?)](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Spears-and-Knives-(and-more%3F))
+
+[Better Mob Drops](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Better-Mob-Drops)
+
+[Starting World Border](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Starting-World-Border)
+
+[Simple Chiseling](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Simple-Chiseling)
