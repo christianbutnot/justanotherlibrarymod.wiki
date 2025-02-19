@@ -32,5 +32,22 @@ Hammers have durability that varies based on the material you used to craft them
 
 # Even More Metals
 Even More Metals is a simple addon mod that adds to the base mod, mainly in uses for the metals, but eventually should include new metals/alloys as well.
-As of version 1.0, this addon only includes Gears that can be used by mod or modpack makers in recipes. They will eventually have more purposes.
+As of version 1.1, this addon includes the following:
+
+## Gears
+Gears ranging from Wooden, Iron, Gold, to Netherite, and all MoreMetals materials, as well as 6 new materials added by EvenMoreMetals
+
+## Materials
+As of 1.1.0, 6 new materials were added to the mod. 
+4 new ores, and 2 new alloys.
+
+### Ores
+Titanium, Platinum, Cobalt, and Incendium all spawn as ores in the world. Platinum and Titanium spawn in the overworld, replacing stone and deepslate as all other overworld ores do.
+
+Cobalt and Incendium however, spawn in the Nether. Cobalt can spawn in patches throughout Netherrack, but Incendium spawns in Basalt Deltas.
+
+### Alloys
+Chromium - An alloy made with Nickel, Iron, and Aluminum Dust
+
+Endersteel - An alloy forged from Steel Dust and Ender Pearl Dust (new as of 1.1.0 of EvenMoreMetals)
 
