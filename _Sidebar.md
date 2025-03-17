@@ -1,5 +1,7 @@
 [JustAnotherLibrary](https://github.com/christianbutnot/justanotherlibrarymod/wiki)
 
+[JALM - Item Types](https://github.com/christianbutnot/justanotherlibrarymod/wiki/JustAnotherLibrary-%E2%80%90-Item-Types) 
+
 [Datapack Information](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Datapacks)
 
 [Modpack Information](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Modpacks)
