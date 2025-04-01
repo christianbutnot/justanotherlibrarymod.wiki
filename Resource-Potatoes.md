@@ -19,6 +19,4 @@ Some recipes require you to mix two types of potato/resin to get a result. It is
 I intend to add potatoes/resin for the vanilla mobs, and any missing vanilla resource that is needed for the mod to be completed.
 
 ## Addons
-Currently, no addons are released, but they are planned and being worked on. 
-
-More Metals support is being worked on, as well as ProgressionUtils, and EssentiallyRuby/Sapphire/Opal.
+As of 4/1/2025, addon possibility will be worked on, through datapacks/resourcepacks. A detailed guide will be added to this as soon as it is ready.
