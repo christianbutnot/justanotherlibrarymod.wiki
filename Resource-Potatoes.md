@@ -21,7 +21,7 @@ I intend to add potatoes/resin for the vanilla mobs, and any missing vanilla res
 ## Addons, Changes, and Datapacks
 
 ### Datapack Possibilities
-As of version 1.0.6, we implemented the ability to change the blocks Resource Potatoes can grow on with the power of block tags. Here is an example datapack you can download, and change, to your needs.
+As of version 1.0.6, we implemented the ability to change the blocks Resource Potatoes can grow on with the power of block tags. Here is an [example datapack](https://www.curseforge.com/minecraft/mc-mods/resource-potatoes/files/6384731) you can download, and change, to your needs.
 
 This is the default version of the Amethyst Potato:
 `{
