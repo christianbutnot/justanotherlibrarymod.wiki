@@ -18,5 +18,23 @@ Some recipes require you to mix two types of potato/resin to get a result. It is
 ## Future Content
 I intend to add potatoes/resin for the vanilla mobs, and any missing vanilla resource that is needed for the mod to be completed.
 
-## Addons
-As of 4/1/2025, addon possibility will be worked on, through datapacks/resourcepacks. A detailed guide will be added to this as soon as it is ready.
+## Addons, Changes, and Datapacks
+
+### Datapack Possibilities
+As of version 1.0.6, we implemented the ability to change the blocks Resource Potatoes can grow on with the power of block tags. Here is an example datapack you can download, and change, to your needs.
+
+This is the default version of the Amethyst Potato:
+`{
+  "values": [
+    "minecraft:budding_amethyst"
+  ]
+}`
+
+To change this, simply replace "minecraft:budding_amethyst" with whatever you choose, like so:
+`{
+  "values": [
+    "mekanism:steel_block"
+  ]
+}`
+
+Of course, it is important to make sure that whatever block you put here, EXISTS in the modpack you are loading. Anything outside of the minecraft namespace would require the mod to be loaded.
