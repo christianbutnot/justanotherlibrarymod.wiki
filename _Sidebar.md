@@ -41,3 +41,5 @@
 [Starting World Border](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Starting-World-Border)
 
 [Simple Chiseling](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Simple-Chiseling)
+
+[Resource Fuels](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Resource-Fuels)
