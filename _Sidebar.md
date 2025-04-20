@@ -43,3 +43,5 @@
 [Simple Chiseling](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Simple-Chiseling)
 
 [Resource Fuels](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Resource-Fuels)
+
+[Ore Clusters] (https://github.com/christianbutnot/justanotherlibrarymod/wiki/Ore-Clusters)
