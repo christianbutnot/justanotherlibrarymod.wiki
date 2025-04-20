@@ -39,3 +39,15 @@ Curse of Injury - Causes the wearer -10% Max Health (Chestplate)
 
 Curse of Eternal Slow - Causes the wearer Slowness (Boots)
 
+
+## Other Enchantments/Enchantment Mods
+### Simple Reach Enchantment
+This mod simply adds a new enchant, Reach, which is a duplicate enchantment of Extend - its main reason for existing is for if I ever want to use only certain enchantments from Bountiful Enchantments
+
+### Just Another Enchantment Mod
+Just Another Enchantment Mod focuses on adding basic enchantments using Potion Effects
+
+Fire Resistant - Grants the wearer Fire Resistance (Helmet)
+Speed - Grants the wearer Speed (Boots)
+Jump Boost - Grants the wearer Jump Boost (Boots)
+Haste - Grants the player holding the item Haste (Tools)
