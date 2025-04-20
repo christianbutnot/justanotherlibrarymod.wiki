@@ -14,5 +14,3 @@ Iron, Gold, Diamond, Emerald, Netherite Coal all are crafted using their specifi
 ![{E3C8E303-D259-4029-A9D4-F052E6353A99}](https://github.com/user-attachments/assets/65d09d6b-8f69-44ef-a333-44f474e9ae1c)
 ![{2441898C-76C2-4875-8FCC-BD016CA2AB4B}](https://github.com/user-attachments/assets/a1c65456-6534-40ba-999a-ef3d3a7345a9)
 ![{66FB5CC8-6BB5-4421-BFED-36142496A637}](https://github.com/user-attachments/assets/0dfe5f1c-0d24-4db2-8403-5599c8e4b628)
-
-
