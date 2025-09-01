@@ -45,3 +45,5 @@
 [Resource Fuels](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Resource-Fuels)
 
 [Ore Clusters](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Ore-Clusters)
+
+[Pixelmon Items](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Pixelmon-Items)
