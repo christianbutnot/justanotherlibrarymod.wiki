@@ -18,6 +18,8 @@
 
 [Resourceful](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Resourceful)
 
+[Openables](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Openables)
+
 [Essentially Mods](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Essentially...)
 
 [Enchantments](https://github.com/christianbutnot/justanotherlibrarymod/wiki/Enchantments)
