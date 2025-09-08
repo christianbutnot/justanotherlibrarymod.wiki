@@ -24,4 +24,19 @@ Following that, is 3 that are hard-coded, and these give Spawn Eggs. One gives p
 
 Then we have the Mob Drop and Resource openables. These ones can be edited by editing the _mobdrop_ and _resource_ tags in _data/openables/tags/item_
 
+## Gift Openables
+Gifts are the newest addition to the mod, which drop more items based on the tier of Gift. These use the GIFT1, through GIFT5 tags in the tag folder to load their possible loot. These are merely just another type of openable added for pack makers who want to do things with them. I personally am using them for server-gifts on servers I host.
+<img width="665" height="115" alt="{19913277-20CD-4898-B5A0-E4239ACDA8CA}" src="https://github.com/user-attachments/assets/745c594b-9679-42f6-8770-f3b56339674c" />
 
+
+
+
+## Custom Openables
+<img width="818" height="152" alt="{BB8EC7C8-37FF-45FF-965B-6D5E4D572D94}" src="https://github.com/user-attachments/assets/1d0343a9-f2a7-4680-8d97-736d0ee5b301" />
+
+
+Currently, the mod has 10 hard-coded custom openables. These always drop 3 items, and can be edited in the lang file as shown in the image above. You can also change their assets, to make something like this:
+<img width="418" height="129" alt="{E25FE25C-4C24-467B-B6F3-7C7FA11E6FDF}" src="https://github.com/user-attachments/assets/8a062c47-f705-4641-86c7-e6f8b62afa97" />
+
+
+To customize them, you edit the lang file to give it your name and tooltip, and then you can also change the model by editing the _assets/openables/model/item_ json file that matches the openable in question. I recommend using blockbench to do this.
